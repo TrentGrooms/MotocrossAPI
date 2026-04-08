@@ -1,0 +1,16 @@
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\bin\Debug\net10.0\MotocrossStats.Application.deps.json
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\bin\Debug\net10.0\MotocrossStats.Application.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\bin\Debug\net10.0\MotocrossStats.Application.pdb
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\bin\Debug\net10.0\MotocrossStats.Domain.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\bin\Debug\net10.0\MotocrossStats.Domain.pdb
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.csproj.AssemblyReference.cache
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.AssemblyInfoInputs.cache
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.AssemblyInfo.cs
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.csproj.CoreCompileInputs.cache
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.sourcelink.json
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\Motocros.2E7026E2.Up2Date
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\refint\MotocrossStats.Application.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\MotocrossStats.Application.pdb
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Application\obj\Debug\net10.0\ref\MotocrossStats.Application.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MotocrossStats.Application/1.0.0": {
+        "dependencies": {
+          "MotocrossStats.Domain": "1.0.0"
+        },
+        "runtime": {
+          "MotocrossStats.Application.dll": {}
+        }
+      },
+      "MotocrossStats.Domain/1.0.0": {
+        "runtime": {
+          "MotocrossStats.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MotocrossStats.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MotocrossStats.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

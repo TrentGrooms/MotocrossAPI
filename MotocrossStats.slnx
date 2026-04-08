@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MotocrossStats.API/MotocrossStats.API.csproj" />
+  <Project Path="MotocrossStats.Application/MotocrossStats.Application.csproj" />
+  <Project Path="MotocrossStats.Domain/MotocrossStats.Domain.csproj" />
+  <Project Path="MotocrossStats.Infrastructure/MotocrossStats.Infrastructure.csproj" />
+  <Project Path="MotocrossStats.Tests/MotocrossStats.Tests.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\bin\Debug\net10.0\MotocrossStats.Domain.deps.json
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\bin\Debug\net10.0\MotocrossStats.Domain.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\bin\Debug\net10.0\MotocrossStats.Domain.pdb
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.AssemblyInfoInputs.cache
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.AssemblyInfo.cs
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.csproj.CoreCompileInputs.cache
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.sourcelink.json
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\refint\MotocrossStats.Domain.dll
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\MotocrossStats.Domain.pdb
+C:\Users\trent\OneDrive\Desktop\Motocross Stats\MotocrossStats.Domain\obj\Debug\net10.0\ref\MotocrossStats.Domain.dll

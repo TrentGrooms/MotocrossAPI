@@ -1,0 +1,6 @@
+@MotocrossStats.API_HostAddress = http://localhost:5207
+
+GET {{MotocrossStats.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

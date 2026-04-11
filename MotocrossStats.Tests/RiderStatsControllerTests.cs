@@ -15,7 +15,7 @@ public class RiderStatsControllerTests
     
     private RiderDbContext GetInMemoryDbContext() {
         var options = new DbContextOptionsBuilder<RiderDbContext>()
-            .UseInMemoryDatabase(databaseName: "RiderStatsTestDb")
+            .UseInMemoryDatabase(databaseName: Guid.NewGuid().ToString())
             .Options;
 
         return new RiderDbContext(options);
@@ -111,6 +111,30 @@ public class RiderStatsControllerTests
 
         Assert.IsType<OkObjectResult>(result);
         
+    }
+
+    [Fact]
+    public async Task GetRiderRankings_ReturnsOkResult_OrderedByWinPercentage()
+    {
+        var context = GetInMemoryDbContext();
+        var service = new RiderStatsService();
+        var controller = new RiderStatsController(context, service);
+
+        context.RiderStats.AddRange(
+            new RiderStats { RiderName = "Rider 1", TotalRaces = 100, TotalWins = 90, TotalPodiums = 95 },
+            new RiderStats { RiderName = "Rider 2", TotalRaces = 80, TotalWins = 40, TotalPodiums = 60 }
+        );
+
+        await context.SaveChangesAsync();
+
+        var result = await controller.GetRiderRankings();
+
+        var ok =Assert.IsType<OkObjectResult>(result);
+        var rankings = Assert.IsAssignableFrom<List<RiderStats>>(ok.Value);
+        Assert.Equal(2, rankings.Count);
+        Assert.Equal("Rider 1", rankings[0].RiderName);
+        Assert.Equal("Rider 2", rankings[1].RiderName);
+
     }
 
    

@@ -27,13 +27,6 @@ public class RiderStatsController : ControllerBase
         return Ok(stats);
     }
 
-    [HttpPost("calculate")]
-    public async Task<IActionResult> CalculateRiderStats(RiderStats rider)
-    {
-        _service.CalculateRiderStats(rider);
-        return Ok(rider);
-    }
-
     [HttpPost]
     public async Task<IActionResult> CreateRider(RiderStats rider)
     {
@@ -61,17 +54,6 @@ public class RiderStatsController : ControllerBase
         };
         return Ok(summary);
 
-    }
-
-    [HttpGet("{id}")]
-    public async Task<IActionResult> GetRider(int id)
-    {
-        var rider = await _context.RiderStats.FindAsync(id);
-        if (rider == null)
-        {
-            return NotFound();
-        }
-        return Ok(rider);
     }
 
     [HttpGet("rankings")]
